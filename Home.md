@@ -20,15 +20,18 @@ Include fan-engagement hooks (chantable, dynamic builds, viral-ready drops)
 
 Maintain strong live performance potential
 
-**Content Structure:** Each song must include:
+**Content Structure:** 
+Each song must include:
 [Intro], [Verse], [Pre-Chorus], [Chorus], [Bridge], [Outro]
 
-**BPM & Key Signature: **Always specify at top (e.g., 96 BPM | Afrobeats x Soul | Key: C Major).
+**BPM & Key Signature: **
 
-No Drift: Do not drift into unrelated genres or styles.
+Always specify at top (e.g., 96 BPM | Afrobeats x Soul | Key: C Major).
 
-0.1 Additional Enhancements for Precision & Live Readiness
-Performance Dynamics Tags
+**No Drift:** Do not drift into unrelated genres or styles.
+
+### **0.1 Additional Enhancements for Precision & Live Readiness**
+**Performance Dynamics Tags**
 
 [soft verse | low vocal intensity]
 
@@ -36,7 +39,7 @@ Performance Dynamics Tags
 
 [half-time breakdown | minimal instrumentation]
 
-Production Layer Tags
+**Production Layer Tags**
 
 [wide stereo pads]
 
@@ -44,64 +47,63 @@ Production Layer Tags
 
 [center-panned vocal | stereo doubled guitars]
 
-Transition & Flow Control
+**Transition & Flow Control**
 
 [smooth crossfade intro to verse]
 
 [drum fill transition into chorus]
 
-Live Arrangement Readiness
+**Live Arrangement Readiness**
 
 [crowd-call section]
 
 [band drop-out before final chorus]
 
-1. Suno AI Prompting & Meta Tag Guide
-What Is a Meta Tag?
+**1. Suno AI Prompting & Meta Tag Guide**
 
 Meta tags are bracketed cues (e.g., [Intro], [Chorus], [explosive drop]) placed in lyrics. They control:
 
-Section structure
+_Section structure_
 
-Vocal delivery
+_Vocal delivery_
 
-Emotional dynamics
+_Emotional dynamics_
 
-Instrumental arrangement
+_Instrumental arrangement_
 
-Transitions & drops
+_Transitions & drops_
 
-Basic Structure Tags
+**Basic Structure Tags**
 
 [Intro], [Verse], [Chorus], [Pre-Chorus], [Bridge], [Build], [Drop], [Breakdown], [Outro]
 
-Vocal Identity Tags
+**Vocal Identity Tags**
 
 [chant vocals], [autotuned delivery], [raspy lead vocal], [spoken word verse], [anthemic chorus], [stacked harmonies], [crowd-style vocals], [emotional build-up], [cinematic vocal pacing]
 
-Genre Fusion + Energy Tags
+**Genre Fusion + Energy Tags**
 
 [trap gospel], [cinematic breakdown], [halftime switch], [genre fusion build], [emotional drop], [hybrid verse section], [dynamic chorus], [rise-fall pacing], [fusion hook], [rhythm contrast]
 
-Advanced Structure Tags
+**Advanced Structure Tags**
 
 [slow intro], [spoken verse], [build-up pre-chorus], [bridge with drop], [beat switch], [outro chant], [emotional release], [hook delay]
 
-Hook + Drop Tags
+**Hook + Drop Tags**
 
 [chant hook], [hook first], [hook delay], [explosive drop], [emotional drop], [crowd-response hook], [melodic hook], [post-chorus drop], [syncopated drop], [surprise silence]
 
-Instrumental Tags
+**Instrumental Tags**
 
 [guitar solo], [instrumental], [break], [drum fill], [riser build], [bass drop]
 
-2. Advanced Meta Tag Stacking
+### **2. Advanced Meta Tag Stacking**
 
 Use the | symbol inside brackets to combine multiple cues.
 
 Acts like an AND operator.
 
-Best practices:
+**Best practices:**
 
 Start with core element.
 
@@ -111,7 +113,7 @@ Use era or style anchors.
 
 Keep concise but production-ready.
 
-Examples:
+_**Examples:**_
 
 [60s jangly guitar rhythm | clean Fender tone | bright treble EQ | light spring reverb | tambourine hits]
 
@@ -119,7 +121,8 @@ Examples:
 
 [explosive drop | sidechained synth bass | layered white noise riser | sub drop impact | stereo delay tail]
 
-3. Genre Prompt Guide — Stacked Meta Tag Edition
+### **3. Genre Prompt Guide — Stacked Meta Tag Edition**
+
 EDM / Festival Banger
 [explosive drop | sidechained synth bass | layered white noise riser | sub drop impact | stereo delay tail]  
 [melodic hook | airy female vocal | octave harmony stack | reverb tail]  
@@ -145,10 +148,10 @@ Country / Party Rock
 [anthemic chorus | pedal steel guitar | light snare reverb | stacked harmonies]  
 [hook first | banjo plucks | acoustic strums | tambourine]  
 
-4. Advanced Options
-Song Creation
+**4. Advanced Options**
+_Song Creation_
 
-Weirdness:
+**Weirdness:**
 
 0–25% → safe/radio
 
@@ -156,7 +159,7 @@ Weirdness:
 
 75%+ → experimental
 
-Style Influence:
+**Style Influence:**
 
 0–25% → loose adherence
 
@@ -164,15 +167,15 @@ Style Influence:
 
 80–100% → strict adherence
 
-Remix
+_Remix_
 
-Audio Influence:
+**Audio Influence:**
 
 20–30% → transformative remix
 
 80%+ → faithful remix
 
-Recommended Combos:
+**Recommended Combos:**
 
 Authentic genre recreation → Weirdness 20–35%, Style 90–100%
 
@@ -182,14 +185,14 @@ Wild experiment → Weirdness 70%+, Style 40–60%
 
 Faithful remix → Audio 80%+, Weirdness 20–30%, Style 90%+
 
-5. Embedding Meta Tags in Lyrics
+**5. Embedding Meta Tags in Lyrics**
 
 Always embed at start of each section:
 
 [Chorus | anthemic chorus | stacked harmonies | modern pop polish | bass drop]  
 We light it up like fire  
 
-6. Producer-Level Meta Tagging
+**6. Producer-Level Meta Tagging**
 
 Add arrangement & mix details with category labels:
 
@@ -208,7 +211,7 @@ Use bar counts sparingly:
 
 [fade out on clean arpeggio]
 
-7. Full Example Song — Rock/Pop Fusion
+_**7. Full Example Song — Rock/Pop Fusion**_
 96 BPM | Modern Pop x 60s Rock | Key: C Major | Vocal Range: Baritone A2–E4  
 
 [Intro | Instrumentation: 60s jangly guitar rhythm | clean Fender tone | spring reverb | tambourine]  
@@ -247,15 +250,15 @@ Dancing on the rooftop under neon light
 [Vocal: chant + sustained “Encore!” | fade out on feedback]  
 Meow-oh-oh, yeah, yeah — Encore! Encore!  
 
-📊 Suno Default Style Weights (Reference Only)
+### _**📊 Suno Default Style Weights (Reference Only)**_
 
-This dataset lists all default Suno styles and their co-existing weights.
+This dataset lists all default Suno styles as of v4.0 and their co-existing weights.
 
-Default Styles
+_**Default Styles**_
 
 pop, rock, rap, metal, electronic, upbeat, melodic, dark, piano, hip hop, epic, bass, emotional, acoustic, aggressive, trap, country, edm, r&b, jazz, ballad, funk, guitar, hard rock, slow, synthwave, dance, folk, heavy metal, atmospheric, catchy, sad, indie, house, j-pop, dreamy, soul, punk, powerful, male voice, lo-fi, uplifting, female voice, chill, techno, ambient, blues, romantic, male vocals, reggae, orchestral, opera, female vocals, fast, energetic, vocaloid, drum, melancholic, intense, dubstep, alternative rock, emo, disco, smooth, experimental, synth, psychedelic, progressive, k-pop, mellow, groovy, 80s, japanese, anthemic, violin, nu metal, pop rock, electric guitar, cinematic, classical, cantonese, heartfelt, ethereal, swing, electro, flute, female singer, grunge, deep, drum and bass, trance, indie pop, gospel, anime, math rock, 90s, dramatic, industrial, electropop, phonk, beat, acoustic guitar, futuristic, bounce drop, mutation funk
 
-Co-Existing Styles Dictionary
+_**Co-Existing Styles Dictionary**_
 
 Due to size, this is presented as JSON-style blocks for reference.
 
@@ -315,7 +318,7 @@ Example: House
   "trance": 24  
 }
 
-How to Use
+**How to Use**
 
 Stronger weights = stronger likelihood Suno blends those tags.
 
