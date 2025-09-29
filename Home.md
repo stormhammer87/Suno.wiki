@@ -252,7 +252,7 @@ Meow-oh-oh, yeah, yeah — Encore! Encore!
 
 ### _**📊 Suno Default Style Weights (Reference Only)**_
 
-This dataset lists all default Suno styles as of v4.0 and their co-existing weights.
+This dataset lists some of default Suno styles as of v4.0 and their co-existing weights.
 
 _**Default Styles**_
 
