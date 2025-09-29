@@ -1,5 +1,5 @@
-📘 Suno AI One-Stop Production Manual — FINAL
-0. Technical & Content Requirements
+📘###  Suno AI One-Stop Production Manual — FINAL
+**0. Technical & Content Requirements**
 
 All non-lyrical elements (instrumentation, vocalizations, harmonies, vocal cues, vocal range notation, EQ/mix guidance, BPM shifts, ad-libs) must be placed inside [brackets].
 
