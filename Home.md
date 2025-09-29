@@ -1,17 +1,18 @@
-📘###  Suno AI One-Stop Production Manual — FINAL
+**📘###  Suno AI One-Stop Production Manual — FINAL**
+
 **0. Technical & Content Requirements**
 
 All non-lyrical elements (instrumentation, vocalizations, harmonies, vocal cues, vocal range notation, EQ/mix guidance, BPM shifts, ad-libs) must be placed inside [brackets].
 
 Vocal Range: Always specify (e.g., Baritone A2–F4, Soprano C4–A5). Highlight falsetto or belted moments when relevant.
 
-Song Length:
+**Song Length:**
 
 Max: 4:30 runtime
 
 Target: under 4:00, unless structure demands otherwise
 
-Style Requirements:
+**Style Requirements:**
 
 Blend lyrical quality with marketability
 
@@ -19,10 +20,10 @@ Include fan-engagement hooks (chantable, dynamic builds, viral-ready drops)
 
 Maintain strong live performance potential
 
-Content Structure: Each song must include:
+**Content Structure:** Each song must include:
 [Intro], [Verse], [Pre-Chorus], [Chorus], [Bridge], [Outro]
 
-BPM & Key Signature: Always specify at top (e.g., 96 BPM | Afrobeats x Soul | Key: C Major).
+**BPM & Key Signature: **Always specify at top (e.g., 96 BPM | Afrobeats x Soul | Key: C Major).
 
 No Drift: Do not drift into unrelated genres or styles.
 
